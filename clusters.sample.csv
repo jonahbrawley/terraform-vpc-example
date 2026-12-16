@@ -1,0 +1,8 @@
+# name,version,channel_group,billing_account,support_role_arn,worker_role_arn,vpc_cidr
+# Role ARNs are optional; an empty channel_group defaults to "stable".
+# vpc_cidr is optional (/16 to /21) and is used for both the VPC and the cluster's machine CIDR;
+# if empty, a free 10.x.0.0/16 is picked. Leave earlier optional columns empty to reach it (,,).
+name,version,channel_group,billing_account,support_role_arn,worker_role_arn,vpc_cidr
+dewit-hcp-418,4.18.59,eus,123456789012
+dewit-hcp-419,4.19.55,stable,123456789012,,,10.20.0.0/16
+dewit-hcp-420,4.20.46,eus,123456789012,arn:aws-us-gov:iam::123456789012:role/ManagedOpenShift-HCP-ROSA-Support-Role,arn:aws-us-gov:iam::123456789012:role/ManagedOpenShift-HCP-ROSA-Worker-Role

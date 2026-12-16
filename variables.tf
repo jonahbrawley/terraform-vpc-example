@@ -66,6 +66,12 @@ variable "single_az_only" {
   default     = true
 }
 
+variable "single_nat_gateway" {
+  description = "Create one shared NAT gateway for all private subnets instead of one per subnet"
+  type        = bool
+  default     = false
+}
+
 variable "extra_tags" {
   description = "Extra tags to apply to AWS resources"
   type = map

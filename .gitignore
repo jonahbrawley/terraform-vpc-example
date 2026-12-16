@@ -1,6 +1,8 @@
 # Local .terraform directories
 **/.terraform/*
 
+.DS_Store
+
 # .tfstate files
 *.tfstate
 *.tfstate.*
@@ -37,3 +39,7 @@ terraform.rc
 
 # Output of create-hcp-clusters.sh
 hcp-clusters-summary.txt
+
+# Cluster input files for create-hcp-clusters.sh
+clusters*.csv
+!clusters.sample.csv

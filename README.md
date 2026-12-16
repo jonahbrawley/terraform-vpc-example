@@ -67,6 +67,7 @@
 | private\_subnets\_only | Only create private subnets | `bool` | `false` | no |
 | region | Region to create AWS infrastructure resources for a<br>  ROSA with hosted control planes cluster. (required) | `string` | n/a | yes |
 | single\_az\_only | Only create subnets in a single availability zone | `bool` | `true` | no |
+| single\_nat\_gateway | Create one shared NAT gateway for all private subnets instead of one per subnet | `bool` | `false` | no |
 | subnet\_azs | List of availability zone names or IDs that subnets can get deployed into.<br>  If not provided, defaults to well known AZ IDs for each region.<br>  Does not currently support Local Zones, Outpost, or Wavelength. | `list(string)` | `[]` | no |
 | subnet\_cidr\_prefix | The CIDR prefix value to use when dividing up the VPC CIDR range into subnet ranges.<br>  E.g., 24 to create equal subnets of size "24": 10.0.1.0/24, 10.0.2.0/24, etc. | `number` | `24` | no |
 | vpc\_cidr | IPv4 CIDR netmask for the VPC resource.<br>  This should equal or include the cluster's Machine CIDR netmask. | `string` | `"10.0.0.0/16"` | no |
